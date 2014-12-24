@@ -1,0 +1,56 @@
+
+### 国内站点
+
+* [objcio](http://object.io/)
+* [cocoachina](cocoachina.com)
+* [code4 app](code4app.com)
+* [懒人代码库](http://www.lanrenios.com/ios/ipad/list_51_4.html)
+
+### 国内博客
+
+* [唐巧](http://blog.devtang.com/)
+* [虾神](http://blog.txx.im/?from=inf&wvr=5&loc=infblog)
+* [喵神](http://onevcat.com/?from=inf&wvr=5&loc=infblog)
+* [罗朝辉](http://www.cppblog.com/kesalin/archive/2011/10/28/cocoa_plugin.html)
+* [beyondvincent](http://beyondvincent.com/blog/archives/)
+* [一个不错的博客](http://esoftmobile.com/)
+* [果粒橙 不解释](http://nsobject.me/)
+
+
+-----
+
+* [一个访问速度很慢的](http://blog.nswebfrog.com/2014/12/22/swift-script/#541841-tsina-1-77759-d0fc3b3b40d03e6b36d60be81253e42e)
+* [travis fir创始人](http://imi.im/)
+* [雨松MOMO unity3d 游戏](http://www.xuanyusong.com/)
+* [hsatac 繁体字](http://blog.hsatac.net/)
+
+### 一些不错的文章
+
+* [iOS 开源项目索引](http://www.open-open.com/lib/view/open1387098154281.html)
+* [github 一些不错的demo](http://github.ibireme.com/github/list/ios/#)
+
+### 国外博客
+
+* [国外博客1](http://www.thinkandbuild.it/)
+* [国外博客2](http://robb.is/)
+* [国外博客3](http://commandshift.co.uk/)
+* [国外博客4](http://indieambitions.com/)
+* [国外博客5](http://nvie.com/)
+* [国外博客6](http://blog.ittybittyapps.com/)
+* [国外博客7](http://adoptioncurve.net/)
+* [国外博客8](http://nvie.com/)
+
+### 国外站点
+
+* [mattt 的个人站，讲 oc 不错](http://nshipster.com/)
+
+* [国外类似 code4 app ](https://maniacdev.com/)
+
+
+### 动画效果
+
+* [讲一些很炫酷的动画效果](http://subjc.com/)
+
+### 产品/运营
+
+* [运营](http://stuartkhall.com/)
