@@ -27,6 +27,7 @@
 
 ### swift
 * [中国swift小组](http://letsswift.com/)
+* [中国 swift 对apple文档的翻译](http://c.biancheng.net/cpp/html/2428.html)
 
 
 ### 一些不错的文章
