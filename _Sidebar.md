@@ -11,16 +11,14 @@
 * [唐巧](http://blog.devtang.com/)
 * [虾神](http://blog.txx.im/?from=inf&wvr=5&loc=infblog)
 * [喵神](http://onevcat.com/?from=inf&wvr=5&loc=infblog)
+* [罗坤](http://blog.cnbluebox.com/)
+* [阿毛](http://xiangwangfeng.com/)
 * [罗朝辉](http://www.cppblog.com/kesalin/archive/2011/10/28/cocoa_plugin.html)
 * [beyondvincent](http://beyondvincent.com/blog/archives/)
 * [蓝鸥的 bbs](http://bbs.lanou3g.com/forum.php?mod=forumdisplay&fid=102)
 * [叶孤城的简书](http://www.jianshu.com/users/b82d2721ba07/latest_articles)
 * [一个不错的博客](http://esoftmobile.com/)
 * [果粒橙 不解释](http://nsobject.me/)
-
-* [一个swift的个人博客](http://blog.csdn.net/woaifen3344/article/category/2314809)
-* [一个讲 swift 基础的网站](http://www.yiibai.com/swift/patterns.html)
-
 
 -----
 
@@ -30,7 +28,13 @@
 * [hsatac 繁体字](http://blog.hsatac.net/)
 
 ### swift
+
+* [一个swift的个人博客](http://blog.csdn.net/woaifen3344/article/category/2314809)
+* [一个讲 swift 基础的网站](http://www.yiibai.com/swift/patterns.html)
 * [swift me](http://www.swiftmi.com/topic/65.html)
+* [中国swift小组](http://letsswift.com/)
+* [中国 swift 对apple文档的翻译](http://c.biancheng.net/cpp/html/2428.html)
+
 
 
 ### 一些不错的文章
