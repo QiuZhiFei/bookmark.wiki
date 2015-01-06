@@ -13,8 +13,13 @@
 * [喵神](http://onevcat.com/?from=inf&wvr=5&loc=infblog)
 * [罗朝辉](http://www.cppblog.com/kesalin/archive/2011/10/28/cocoa_plugin.html)
 * [beyondvincent](http://beyondvincent.com/blog/archives/)
+* [蓝鸥的 bbs](http://bbs.lanou3g.com/forum.php?mod=forumdisplay&fid=102)
+* [叶孤城的简书](http://www.jianshu.com/users/b82d2721ba07/latest_articles)
 * [一个不错的博客](http://esoftmobile.com/)
 * [果粒橙 不解释](http://nsobject.me/)
+
+* [一个swift的个人博客](http://blog.csdn.net/woaifen3344/article/category/2314809)
+* [一个讲 swift 基础的网站](http://www.yiibai.com/swift/patterns.html)
 
 
 -----
@@ -23,6 +28,10 @@
 * [travis fir创始人](http://imi.im/)
 * [雨松MOMO unity3d 游戏](http://www.xuanyusong.com/)
 * [hsatac 繁体字](http://blog.hsatac.net/)
+
+### swift
+* [swift me](http://www.swiftmi.com/topic/65.html)
+
 
 ### 一些不错的文章
 
