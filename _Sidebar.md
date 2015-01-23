@@ -11,6 +11,7 @@
 * [唐巧](http://blog.devtang.com/)
 * [虾神](http://blog.txx.im/?from=inf&wvr=5&loc=infblog)
 * [喵神](http://onevcat.com/?from=inf&wvr=5&loc=infblog)
+* [念茜](http://blog.csdn.net/yiyaaixuexi/article/details/18220875)
 * [罗坤](http://blog.cnbluebox.com/)
 * [阿毛](http://xiangwangfeng.com/)
 * [罗朝辉](http://www.cppblog.com/kesalin/archive/2011/10/28/cocoa_plugin.html)
