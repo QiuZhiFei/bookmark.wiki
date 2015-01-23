@@ -27,6 +27,10 @@
 * [雨松MOMO unity3d 游戏](http://www.xuanyusong.com/)
 * [hsatac 繁体字](http://blog.hsatac.net/)
 
+------
+
+* [一个基础博客](http://blog.csdn.net/likendsl/article/category/1114072)
+
 ### swift
 
 * [一个swift的个人博客](http://blog.csdn.net/woaifen3344/article/category/2314809)
