@@ -20,6 +20,7 @@
 * [叶孤城的简书](http://www.jianshu.com/users/b82d2721ba07/latest_articles)
 * [一个不错的博客](http://esoftmobile.com/)
 * [果粒橙 不解释](http://nsobject.me/)
+* [iOS周报](http://weekly.ios-wiki.com/history)
 
 -----
 
