@@ -3,6 +3,7 @@
 
 * [objcio](http://object.io/)
 * [cocoachina](cocoachina.com)
+* [cocoachina 代码库](http://code.cocoachina.com/)
 * [code4 app](code4app.com)
 * [懒人代码库](http://www.lanrenios.com/ios/ipad/list_51_4.html)
 
@@ -64,6 +65,10 @@
 * [mattt 的个人站，讲 oc 不错](http://nshipster.com/)
 
 * [国外类似 code4 app ](https://maniacdev.com/)
+
+### 游戏
+
+* [师兄的博客](http://blog.csdn.net/liuyuyefz/article/details/35573119)
 
 
 ### 动画效果
