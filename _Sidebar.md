@@ -31,6 +31,7 @@
 * [雨松MOMO unity3d 游戏](http://www.xuanyusong.com/)
 * [hsatac 繁体字](http://blog.hsatac.net/)
 
+* [郭麟](http://lincode.github.io/)
 ------
 
 * [一个基础博客](http://blog.csdn.net/likendsl/article/category/1114072)
