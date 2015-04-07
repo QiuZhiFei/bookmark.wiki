@@ -80,3 +80,7 @@
 ### 产品/运营
 
 * [运营](http://stuartkhall.com/)
+
+### 设计
+
+* [不错的设计博客](http://blog.akanelee.me/)
